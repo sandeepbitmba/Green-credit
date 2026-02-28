@@ -1,0 +1,23 @@
+Category,Metric,Value
+Total Sample Size,Enterprises,3000
+Women-led,Count,912
+Women-led,Percentage,30.40%
+Minority-owned,Count,1117
+Minority-owned,Percentage,37.23%
+Rural,Count,1164
+Rural,Percentage,38.80%
+Underserved Group,Count,2209
+Underserved Group,Percentage,73.63%
+Green Industry,Count,1792
+Green Industry,Percentage,59.73%
+Mean ESG Score,,64.91
+Mean Carbon Footprint,,49.06
+Mean Water Efficiency,,75.24
+Mean Renewable Energy Use,,28.65
+Mean Annual Revenue,,67173.59
+Mean Profit Margin,,0.12
+Mean Assets,,123943.99
+Missing Revenue (Before),,4.80%
+Missing Carbon Footprint (Before),,1.40%
+Missing ESG Score (Before),,2.80%
+Missing Values After Treatment,,0%
